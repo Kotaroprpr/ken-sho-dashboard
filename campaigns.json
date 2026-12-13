@@ -5,9 +5,9 @@
     "source_url": "https://atari-ba.com/list/open",
     "first_seen": "2026-12-08T13:18:34.985410+00:00",
     "status": "未確認",
-    "analysis_status": "無料応募候補・送信前確認",
-    "analysis_reason": "無料応募の記載を検出: 購入不要。応募規約・応募方法の最終確認が必要",
-    "deadline": "12月13日",
+    "analysis_status": "要確認",
+    "analysis_reason": "ページ取得失敗: HTTPError",
+    "deadline": "",
     "prize": ""
   },
   {
