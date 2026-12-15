@@ -14,7 +14,7 @@ footer{font-size:11px;color:#7b8492;margin-top:20px;line-height:1.6}
 </style></head><body>
 <header><h1>懸賞ウォッチャー</h1><p>無料応募の候補を確認して、応募状況を管理</p><p style="margin-top:6px">自動判定は候補抽出です。応募条件は必ず公式ページで確認してください。</p></header>
 <div class="stats"><div class="stat"><b id="total">-</b><span>掲載件数</span></div><div class="stat"><b id="todo">-</b><span>未応募</span></div><div class="stat"><b id="done">-</b><span>応募済み</span></div></div>
-<div class="toolbar"><input id="q" placeholder="キャンペーン名で検索"><select id="filter"><option value="active">締切前のみ</option><option value="all">すべて</option><option value="無料応募候補・送信前確認">無料応募候補</option><option value="手動確認">手動確認</option><option value="対象外候補">対象外候補</option><option value="未応募">未応募</option><option value="応募済み">応募済み</option><option value="対象外">対象外</option></select></div>
+<div class="toolbar"><input id="q" placeholder="キャンペーン名で検索"><select id="filter"><option value="priority">応募しやすい順</option><option value="active">締切前のみ</option><option value="all">すべて</option><option value="無料応募候補・送信前確認">無料応募候補</option><option value="手動確認">手動確認</option><option value="対象外候補">対象外候補</option><option value="未応募">未応募</option><option value="応募済み">応募済み</option><option value="対象外">対象外</option></select></div>
 <main id="items"><div class="empty">キャンペーン情報を読み込み中…</div></main>
 <footer>「無料応募候補」は無料応募の確定を意味しません。購入・会員登録・SNS操作などの条件と締切を公式ページで確認してください。応募状況はこのブラウザ内に保存され、別端末とは同期されません。</footer>
 <script>
@@ -33,13 +33,14 @@ function deadlineDate(value){
 }
 function isExpired(x){const d=deadlineDate(x.deadline);return d!==null&&d<new Date();}
 function render(){const state=saved(),q=document.querySelector('#q').value.toLowerCase(),f=document.querySelector('#filter').value;
-const list=rows.filter(x=>(x.title||'').toLowerCase().includes(q)).filter(x=>{
+let list=rows.filter(x=>(x.title||'').toLowerCase().includes(q)).filter(x=>{
 const status=state[x.url]||'未応募';
-if(f==='active')return !isExpired(x);
+if(f==='priority')return !isExpired(x)&&['無料応募候補・送信前確認','手動確認','要確認'].includes(x.analysis_status);if(f==='active')return !isExpired(x);
 if(['無料応募候補・送信前確認','手動確認','対象外候補'].includes(f))return x.analysis_status===f;
 if(f==='未応募'||f==='応募済み'||f==='対象外')return status===f;
 return true;
 });
+if(f==='priority'){const rank=x=>x.analysis_status==='無料応募候補・送信前確認'?0:x.analysis_status==='手動確認'?1:2;list.sort((a,b)=>rank(a)-rank(b)||(Number(Boolean(b.forms&&b.forms.length))-Number(Boolean(a.forms&&a.forms.length)))||String(a.deadline||'').localeCompare(String(b.deadline||''),'ja'));}
 document.querySelector('#total').textContent=rows.length;document.querySelector('#todo').textContent=rows.filter(x=>(state[x.url]||'未応募')==='未応募').length;document.querySelector('#done').textContent=rows.filter(x=>state[x.url]==='応募済み').length;
 const root=document.querySelector('#items');root.innerHTML='';
 if(!list.length){root.innerHTML='<div class="empty">該当するキャンペーンはありません</div>';return}
