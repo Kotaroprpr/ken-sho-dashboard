@@ -5,10 +5,13 @@
     "source_url": "https://atari-ba.com/list/open",
     "first_seen": "2026-12-15T15:24:21.444514+00:00",
     "status": "未確認",
-    "analysis_status": "無料応募候補・送信前確認",
-    "analysis_reason": "無料応募の記載を検出: 購入不要。購入条件・会員登録・SNS操作等がないか公式規約の確認が必要",
+    "analysis_status": "手動確認",
+    "analysis_reason": "応募に追加操作が必要な可能性: フォロー、リポスト、会員登録。無料応募の記載があっても、登録・ログイン・SNS操作等を公式規約で確認してください",
     "deadline": "12月27日",
-    "prize": ""
+    "prize": "",
+    "form_status": "未検出・要確認",
+    "form_note": "ページ内に通常のHTMLフォームを検出できません（外部フォーム・JavaScript形式の可能性あり）",
+    "forms": []
   },
   {
     "title": "一般 5と0のつく日に新会員登録で500円相当あたるキャンペーン 5と0のつく日にファミマふるさと納税へ新規会員登録をしていただくと、抽選で100名様に500円相当のファミマポイントがあたります。 12月1日（火） ～ 12月31日（木）",
@@ -17,9 +20,12 @@
     "first_seen": "2026-12-15T15:24:17.334783+00:00",
     "status": "未確認",
     "analysis_status": "手動確認",
-    "analysis_reason": "SNS・アプリ・会員登録・店舗等の操作語: 会員登録、店舗",
+    "analysis_reason": "応募に追加操作が必要な可能性: 会員登録、店舗。無料応募の記載があっても、登録・ログイン・SNS操作等を公式規約で確認してください",
     "deadline": "",
-    "prize": ""
+    "prize": "",
+    "form_status": "未検出・要確認",
+    "form_note": "ページ内に通常のHTMLフォームを検出できません（外部フォーム・JavaScript形式の可能性あり）",
+    "forms": []
   },
   {
     "title": "一般 金・土・日にログインすると1000円相当あたるキャンペーン 金・土・日にファミマふるさと納税サイトへログインしていただくと、抽選で50名様に1,000円相当のファミマポイントがあたります。 12月1日（火） ～ 12月31日（木）",
@@ -28,9 +34,12 @@
     "first_seen": "2026-12-15T15:24:17.334783+00:00",
     "status": "未確認",
     "analysis_status": "手動確認",
-    "analysis_reason": "SNS・アプリ・会員登録・店舗等の操作語: 会員登録、ログイン、店舗",
+    "analysis_reason": "応募に追加操作が必要な可能性: 会員登録、ログイン、店舗。無料応募の記載があっても、登録・ログイン・SNS操作等を公式規約で確認してください",
     "deadline": "12月4日",
-    "prize": ""
+    "prize": "",
+    "form_status": "未検出・要確認",
+    "form_note": "ページ内に通常のHTMLフォームを検出できません（外部フォーム・JavaScript形式の可能性あり）",
+    "forms": []
   },
   {
     "title": "大正製薬 「トリニティーライン Hazumie -はずみへ- エッセンスジェル」プレゼントキャンペーン",
@@ -39,9 +48,12 @@
     "first_seen": "2026-12-14T23:38:52.834041+00:00",
     "status": "未確認",
     "analysis_status": "無料応募候補・送信前確認",
-    "analysis_reason": "無料応募の記載を検出: 購入不要。購入条件・会員登録・SNS操作等がないか公式規約の確認が必要",
+    "analysis_reason": "無料応募の記載を検出: 購入不要。応募資格・応募回数・個人情報の取扱いを公式規約で確認してください",
     "deadline": "12月31日",
-    "prize": ""
+    "prize": "",
+    "form_status": "未検出・要確認",
+    "form_note": "ページ内に通常のHTMLフォームを検出できません（外部フォーム・JavaScript形式の可能性あり）",
+    "forms": []
   },
   {
     "title": "NEW 一般 【ファミリーマート限定】最大10,000円分のえらべるギフトコードが当たるチャンス！また、10連抽選の特典として、100円分のえらべるギフトがもれなくもらえる！ 2026年12月15日（火） ～ 2027年1月11日（月） ※特典進呈日：2027年1月29日（金）まで",
@@ -52,7 +64,35 @@
     "analysis_status": "対象外候補",
     "analysis_reason": "購入が応募条件である可能性の高い表現: 対象商品を購入、レシートをアップロード",
     "deadline": "2027年1月12日",
-    "prize": ""
+    "prize": "",
+    "form_status": "フォーム検出",
+    "form_note": "入力欄の構造のみ検出。入力・送信は行っていません。",
+    "forms": [
+      {
+        "url": "https://vdpro.jp/fm.posacards14/index.html#form_top",
+        "method": "post",
+        "fields": [
+          {
+            "type": "text",
+            "label": "〇〇〇@〇〇〇.com"
+          }
+        ]
+      },
+      {
+        "url": "https://vdpro.jp/fm.posacards14/index.html#form_first",
+        "method": "post",
+        "fields": [
+          {
+            "type": "text",
+            "label": "〇〇〇@〇〇〇.com"
+          },
+          {
+            "type": "checkbox",
+            "label": "chk_apply"
+          }
+        ]
+      }
+    ]
   },
   {
     "title": "ダンディーQUOカードプレゼントキャンペーン",
@@ -63,7 +103,10 @@
     "analysis_status": "要確認",
     "analysis_reason": "ページ取得失敗: HTTPError",
     "deadline": "",
-    "prize": ""
+    "prize": "",
+    "form_status": "未検出・要確認",
+    "form_note": "フォーム確認失敗: HTTPError",
+    "forms": []
   },
   {
     "title": "イゾレッタを知って当てよう!ご褒美プレゼントキャンペーン",
@@ -71,10 +114,13 @@
     "source_url": "https://atari-ba.com/list/open",
     "first_seen": "2026-12-08T13:18:34.985410+00:00",
     "status": "未確認",
-    "analysis_status": "無料応募候補・送信前確認",
-    "analysis_reason": "無料応募の記載を検出: 購入不要。購入条件・会員登録・SNS操作等がないか公式規約の確認が必要",
+    "analysis_status": "手動確認",
+    "analysis_reason": "応募に追加操作が必要な可能性: フォロー、会員登録、QRコード、店舗。無料応募の記載があっても、登録・ログイン・SNS操作等を公式規約で確認してください",
     "deadline": "12月20日",
-    "prize": ""
+    "prize": "",
+    "form_status": "未検出・要確認",
+    "form_note": "ページ内に通常のHTMLフォームを検出できません（外部フォーム・JavaScript形式の可能性あり）",
+    "forms": []
   },
   {
     "title": "ルル75周年 かぜのマストアイテム プレゼントキャンペーン",
@@ -83,9 +129,12 @@
     "first_seen": "2026-12-08T13:18:34.985410+00:00",
     "status": "未確認",
     "analysis_status": "無料応募候補・送信前確認",
-    "analysis_reason": "無料応募の記載を検出: 購入不要。購入条件・会員登録・SNS操作等がないか公式規約の確認が必要",
+    "analysis_reason": "無料応募の記載を検出: 購入不要。応募資格・応募回数・個人情報の取扱いを公式規約で確認してください",
     "deadline": "12月23日",
-    "prize": ""
+    "prize": "",
+    "form_status": "未検出・要確認",
+    "form_note": "ページ内に通常のHTMLフォームを検出できません（外部フォーム・JavaScript形式の可能性あり）",
+    "forms": []
   },
   {
     "title": "おいしく食べて、農業応援！食の実りプレゼントキャンペーン",
@@ -93,10 +142,13 @@
     "source_url": "https://atari-ba.com/list/open",
     "first_seen": "2026-12-08T13:18:34.985410+00:00",
     "status": "未確認",
-    "analysis_status": "無料応募候補・送信前確認",
-    "analysis_reason": "無料応募の記載を検出: 購入不要。購入条件・会員登録・SNS操作等がないか公式規約の確認が必要",
+    "analysis_status": "手動確認",
+    "analysis_reason": "応募に追加操作が必要な可能性: フォロー、会員登録。無料応募の記載があっても、登録・ログイン・SNS操作等を公式規約で確認してください",
     "deadline": "12月31日",
-    "prize": ""
+    "prize": "",
+    "form_status": "未検出・要確認",
+    "form_note": "ページ内に通常のHTMLフォームを検出できません（外部フォーム・JavaScript形式の可能性あり）",
+    "forms": []
   },
   {
     "title": "プチッと鍋 デカポクッションプレゼントキャンペーン",
@@ -105,9 +157,12 @@
     "first_seen": "2026-12-08T13:18:34.985410+00:00",
     "status": "未確認",
     "analysis_status": "無料応募候補・送信前確認",
-    "analysis_reason": "無料応募の記載を検出: 購入不要。購入条件・会員登録・SNS操作等がないか公式規約の確認が必要",
+    "analysis_reason": "無料応募の記載を検出: 購入不要。応募資格・応募回数・個人情報の取扱いを公式規約で確認してください",
     "deadline": "1月8日",
-    "prize": ""
+    "prize": "",
+    "form_status": "未検出・要確認",
+    "form_note": "ページ内に通常のHTMLフォームを検出できません（外部フォーム・JavaScript形式の可能性あり）",
+    "forms": []
   },
   {
     "title": "ファミペイ 抽選で東京宝塚劇場ペアチケットが当たる！キャンペーン 2026年7月28日（火） ～ 2027年1月11日（月）",
@@ -116,8 +171,11 @@
     "first_seen": "2026-12-07T23:38:17.877274+00:00",
     "status": "未確認",
     "analysis_status": "手動確認",
-    "analysis_reason": "SNS・アプリ・会員登録・店舗等の操作語: 公式アカウント、店頭、店舗",
+    "analysis_reason": "応募に追加操作が必要な可能性: 公式アカウント、店頭、店舗。無料応募の記載があっても、登録・ログイン・SNS操作等を公式規約で確認してください",
     "deadline": "2026年7月28日",
-    "prize": ""
+    "prize": "",
+    "form_status": "未検出・要確認",
+    "form_note": "ページ内に通常のHTMLフォームを検出できません（外部フォーム・JavaScript形式の可能性あり）",
+    "forms": []
   }
 ]
