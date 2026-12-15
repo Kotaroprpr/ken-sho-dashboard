@@ -12,22 +12,40 @@ header{padding:12px 4px 18px}h1{font-size:24px;margin:0 0 6px}p{color:#687080;ma
 .card{background:white;border-radius:14px;padding:15px;margin:10px 0;box-shadow:0 1px 5px #0000000b}.top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}.name{font-weight:700;font-size:15px;line-height:1.5}.deadline{font-size:12px;color:#8b4a18;white-space:nowrap}.meta{font-size:12px;color:#687080;margin:8px 0}.reason{font-size:13px;color:#515967;line-height:1.5}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}button{border:1px solid #d9dde4;border-radius:9px;padding:8px 11px;background:#fff;font-size:12px;color:#263142}button.active{background:#e9f1ff;border-color:#8db4f2;color:#174c9a}a{color:#1559a8;text-decoration:none;font-size:13px}.empty{padding:30px;text-align:center;color:#687080}
 footer{font-size:11px;color:#7b8492;margin-top:20px;line-height:1.6}
 </style></head><body>
-<header><h1>懸賞ウォッチャー</h1><p>新着キャンペーンを確認して、応募状況を管理</p></header>
+<header><h1>懸賞ウォッチャー</h1><p>無料応募の候補を確認して、応募状況を管理</p><p style="margin-top:6px">自動判定は候補抽出です。応募条件は必ず公式ページで確認してください。</p></header>
 <div class="stats"><div class="stat"><b id="total">-</b><span>掲載件数</span></div><div class="stat"><b id="todo">-</b><span>未応募</span></div><div class="stat"><b id="done">-</b><span>応募済み</span></div></div>
-<div class="toolbar"><input id="q" placeholder="キャンペーン名で検索"><select id="filter"><option value="all">すべて</option><option value="未応募">未応募</option><option value="応募済み">応募済み</option><option value="対象外">対象外</option></select></div>
+<div class="toolbar"><input id="q" placeholder="キャンペーン名で検索"><select id="filter"><option value="active">締切前のみ</option><option value="all">すべて</option><option value="無料応募候補・送信前確認">無料応募候補</option><option value="手動確認">手動確認</option><option value="対象外候補">対象外候補</option><option value="未応募">未応募</option><option value="応募済み">応募済み</option><option value="対象外">対象外</option></select></div>
 <main id="items"><div class="empty">キャンペーン情報を読み込み中…</div></main>
-<footer>応募条件・締切は必ず公式ページで確認してください。応募状況はこのブラウザ内に保存されます。別の端末とは同期されません。</footer>
+<footer>「無料応募候補」は無料応募の確定を意味しません。購入・会員登録・SNS操作などの条件と締切を公式ページで確認してください。応募状況はこのブラウザ内に保存され、別端末とは同期されません。</footer>
 <script>
 const KEY='prize-watch-status-v1';let rows=[];
 const saved=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch{return {}}};
+function deadlineDate(value){
+  if(!value)return null;
+  const s=String(value).replace(/\\s/g,'');
+  let y,m,d,match;
+  if((match=s.match(/(20\\d{2})年(\\d{1,2})月(\\d{1,2})日?/))){y=+match[1];m=+match[2];d=+match[3];}
+  else if((match=s.match(/(20\\d{2})[.\\/-](\\d{1,2})[.\\/-](\\d{1,2})/))){y=+match[1];m=+match[2];d=+match[3];}
+  else if((match=s.match(/(\\d{1,2})月(\\d{1,2})日/))){m=+match[1];d=+match[2];const now=new Date();y=now.getFullYear();const candidate=new Date(y,m-1,d,23,59,59);if(candidate<new Date(now.getFullYear(),now.getMonth(),now.getDate()))y++;}
+  else return null;
+  const date=new Date(y,m-1,d,23,59,59);
+  return Number.isNaN(date.getTime())?null:date;
+}
+function isExpired(x){const d=deadlineDate(x.deadline);return d!==null&&d<new Date();}
 function render(){const state=saved(),q=document.querySelector('#q').value.toLowerCase(),f=document.querySelector('#filter').value;
-const list=rows.filter(x=>(x.title||'').toLowerCase().includes(q)).filter(x=>f==='all'||(state[x.url]||'未応募')===f);
+const list=rows.filter(x=>(x.title||'').toLowerCase().includes(q)).filter(x=>{
+const status=state[x.url]||'未応募';
+if(f==='active')return !isExpired(x);
+if(['無料応募候補・送信前確認','手動確認','対象外候補'].includes(f))return x.analysis_status===f;
+if(f==='未応募'||f==='応募済み'||f==='対象外')return status===f;
+return true;
+});
 document.querySelector('#total').textContent=rows.length;document.querySelector('#todo').textContent=rows.filter(x=>(state[x.url]||'未応募')==='未応募').length;document.querySelector('#done').textContent=rows.filter(x=>state[x.url]==='応募済み').length;
 const root=document.querySelector('#items');root.innerHTML='';
 if(!list.length){root.innerHTML='<div class="empty">該当するキャンペーンはありません</div>';return}
 for(const x of list){const s=state[x.url]||'未応募',el=document.createElement('article');el.className='card';
-const top=document.createElement('div');top.className='top';const name=document.createElement('div');name.className='name';name.textContent=x.title||'タイトル不明';const date=document.createElement('div');date.className='deadline';date.textContent=x.deadline?'締切 '+x.deadline:'締切不明';top.append(name,date);el.append(top);
-const meta=document.createElement('div');meta.className='meta';meta.textContent=(x.analysis_status||'未判定')+' ・ '+s;el.append(meta);
+const top=document.createElement('div');top.className='top';const name=document.createElement('div');name.className='name';name.textContent=x.title||'タイトル不明';const date=document.createElement('div');date.className='deadline';date.textContent=isExpired(x)?'締切終了':(x.deadline?'締切 '+x.deadline:'締切不明');if(isExpired(x))date.style.color='#9b2c2c';top.append(name,date);el.append(top);
+const meta=document.createElement('div');meta.className='meta';meta.textContent=(x.analysis_status||'未判定')+' ・ '+s+(isExpired(x)?' ・ 締切終了':'');el.append(meta);
 const reason=document.createElement('div');reason.className='reason';reason.textContent=x.analysis_reason||'';el.append(reason);
 const link=document.createElement('p');link.style.marginTop='10px';const a=document.createElement('a');a.href=x.url;a.target='_blank';a.rel='noopener';a.textContent='応募ページ・公式情報を開く ↗';link.append(a);el.append(link);
 const actions=document.createElement('div');actions.className='actions';for(const v of ['未応募','応募済み','対象外']){const b=document.createElement('button');b.textContent=v;if(s===v)b.className='active';b.onclick=()=>{const n=saved();n[x.url]=v;localStorage.setItem(KEY,JSON.stringify(n));render()};actions.append(b)}el.append(actions);root.append(el)}
