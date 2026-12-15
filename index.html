@@ -22,11 +22,11 @@ const KEY='prize-watch-status-v1';let rows=[];
 const saved=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch{return {}}};
 function deadlineDate(value){
   if(!value)return null;
-  const s=String(value).replace(/\\s/g,'');
+  const s=String(value).replace(/\s/g,'');
   let y,m,d,match;
-  if((match=s.match(/(20\\d{2})年(\\d{1,2})月(\\d{1,2})日?/))){y=+match[1];m=+match[2];d=+match[3];}
-  else if((match=s.match(/(20\\d{2})[.\\/-](\\d{1,2})[.\\/-](\\d{1,2})/))){y=+match[1];m=+match[2];d=+match[3];}
-  else if((match=s.match(/(\\d{1,2})月(\\d{1,2})日/))){m=+match[1];d=+match[2];const now=new Date();y=now.getFullYear();const candidate=new Date(y,m-1,d,23,59,59);if(candidate<new Date(now.getFullYear(),now.getMonth(),now.getDate()))y++;}
+  if((match=s.match(/(20\d{2})年(\d{1,2})月(\d{1,2})日?/))){y=+match[1];m=+match[2];d=+match[3];}
+  else if((match=s.match(/(20\d{2})[.\/-](\d{1,2})[.\/-](\d{1,2})/))){y=+match[1];m=+match[2];d=+match[3];}
+  else if((match=s.match(/(\d{1,2})月(\d{1,2})日/))){m=+match[1];d=+match[2];const now=new Date();y=now.getFullYear();const candidate=new Date(y,m-1,d,23,59,59);if(candidate<new Date(now.getFullYear(),now.getMonth(),now.getDate()))y++;}
   else return null;
   const date=new Date(y,m-1,d,23,59,59);
   return Number.isNaN(date.getTime())?null:date;
