@@ -48,6 +48,19 @@ const top=document.createElement('div');top.className='top';const name=document.
 const meta=document.createElement('div');meta.className='meta';meta.textContent=(x.analysis_status||'未判定')+' ・ '+s+(isExpired(x)?' ・ 締切終了':'');el.append(meta);
 const reason=document.createElement('div');reason.className='reason';reason.textContent=x.analysis_reason||'';el.append(reason);
 const link=document.createElement('p');link.style.marginTop='10px';const a=document.createElement('a');a.href=x.url;a.target='_blank';a.rel='noopener';a.textContent='応募ページ・公式情報を開く ↗';link.append(a);el.append(link);
+if(x.forms&&x.forms.length){
+const formBox=document.createElement('div');formBox.className='reason';formBox.style.marginTop='12px';
+const formTitle=document.createElement('strong');formTitle.textContent='応募フォーム情報';formBox.append(formTitle);
+const note=document.createElement('p');note.textContent=x.form_note||'フォーム構造を検出しました。';note.style.marginTop='5px';formBox.append(note);
+x.forms.forEach((form,index)=>{
+const row=document.createElement('p');row.style.marginTop='6px';
+const formLink=document.createElement('a');formLink.href=form.url;formLink.target='_blank';formLink.rel='noopener';formLink.textContent='フォーム '+(index+1)+' を開く ↗';row.append(formLink);formBox.append(row);
+if(form.fields&&form.fields.length){const fields=document.createElement('p');fields.style.marginTop='4px';fields.textContent='検出した入力項目: '+form.fields.map(field=>field.label||field.type).join('・');formBox.append(fields);}
+});
+el.append(formBox);
+}else if(x.form_note){
+const formNote=document.createElement('p');formNote.className='reason';formNote.style.marginTop='10px';formNote.textContent='フォーム確認: '+x.form_note;el.append(formNote);
+}
 const actions=document.createElement('div');actions.className='actions';for(const v of ['未応募','応募済み','対象外']){const b=document.createElement('button');b.textContent=v;if(s===v)b.className='active';b.onclick=()=>{const n=saved();n[x.url]=v;localStorage.setItem(KEY,JSON.stringify(n));render()};actions.append(b)}el.append(actions);root.append(el)}
 }
 document.querySelector('#q').addEventListener('input',render);document.querySelector('#filter').addEventListener('change',render);
