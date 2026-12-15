@@ -59,7 +59,13 @@ if(form.fields&&form.fields.length){const fields=document.createElement('p');fie
 });
 el.append(formBox);
 }else if(x.form_note){
-const formNote=document.createElement('p');formNote.className='reason';formNote.style.marginTop='10px';formNote.textContent='フォーム確認: '+x.form_note;el.append(formNote);
+const formBox=document.createElement('div');formBox.className='reason';formBox.style.marginTop='12px';
+const formNote=document.createElement('p');formNote.textContent='フォーム確認: '+x.form_note;formBox.append(formNote);
+if(x.application_links&&x.application_links.length){
+const heading=document.createElement('p');heading.style.marginTop='7px';heading.textContent='応募導線候補';formBox.append(heading);
+x.application_links.forEach((item,index)=>{const row=document.createElement('p');row.style.marginTop='5px';const link=document.createElement('a');link.href=item.url;link.target='_blank';link.rel='noopener';link.textContent=(item.label||('応募リンク '+(index+1)))+' ↗';row.append(link);formBox.append(row);});
+}
+el.append(formBox);
 }
 const actions=document.createElement('div');actions.className='actions';for(const v of ['未応募','応募済み','対象外']){const b=document.createElement('button');b.textContent=v;if(s===v)b.className='active';b.onclick=()=>{const n=saved();n[x.url]=v;localStorage.setItem(KEY,JSON.stringify(n));render()};actions.append(b)}el.append(actions);root.append(el)}
 }
