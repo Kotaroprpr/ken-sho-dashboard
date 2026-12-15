@@ -9,49 +9,6 @@
     "analysis_reason": "応募に追加操作が必要な可能性: フォロー、リポスト、会員登録。無料応募の記載があっても、登録・ログイン・SNS操作等を公式規約で確認してください",
     "deadline": "12月27日",
     "prize": "",
-    "form_status": "応募リンク検出・フォーム未確認",
-    "form_note": "応募導線らしいリンクを検出しました。リンク先がJavaScript形式・外部サービス・アクセス制限等のため、通常のHTMLフォームは確認できませんでした。",
-    "forms": [],
-    "application_links": [
-      {
-        "url": "https://atari-ba.com/guide/how-to-apply",
-        "label": "応募方法の種類と、それぞれの準備"
-      },
-      {
-        "url": "https://atari-ba.com/list/web",
-        "label": "Web応募"
-      },
-      {
-        "url": "https://atari-ba.com/list/app",
-        "label": "アプリ応募"
-      }
-    ]
-  },
-  {
-    "title": "一般 5と0のつく日に新会員登録で500円相当あたるキャンペーン 5と0のつく日にファミマふるさと納税へ新規会員登録をしていただくと、抽選で100名様に500円相当のファミマポイントがあたります。 12月1日（火） ～ 12月31日（木）",
-    "url": "https://famipay.famidigi.jp/cp/cp244/260915/?utm_source=HP&utm_medium=CP&utm_campaign=lottery-regi",
-    "source_url": "https://www.family.co.jp/campaign.html",
-    "first_seen": "2026-12-15T15:24:17.334783+00:00",
-    "status": "未確認",
-    "analysis_status": "手動確認",
-    "analysis_reason": "応募に追加操作が必要な可能性: 会員登録、店舗。無料応募の記載があっても、登録・ログイン・SNS操作等を公式規約で確認してください",
-    "deadline": "",
-    "prize": "",
-    "form_status": "未検出・要確認",
-    "form_note": "応募リンク・通常のHTMLフォームを検出できません（JavaScript表示や別導線の可能性あり）。",
-    "forms": [],
-    "application_links": []
-  },
-  {
-    "title": "一般 金・土・日にログインすると1000円相当あたるキャンペーン 金・土・日にファミマふるさと納税サイトへログインしていただくと、抽選で50名様に1,000円相当のファミマポイントがあたります。 12月1日（火） ～ 12月31日（木）",
-    "url": "https://famipay.famidigi.jp/cp/cp245/261001/?utm_source=HP&utm_medium=CP&utm_campaign=logincp",
-    "source_url": "https://www.family.co.jp/campaign.html",
-    "first_seen": "2026-12-15T15:24:17.334783+00:00",
-    "status": "未確認",
-    "analysis_status": "手動確認",
-    "analysis_reason": "応募に追加操作が必要な可能性: 会員登録、ログイン、店舗。無料応募の記載があっても、登録・ログイン・SNS操作等を公式規約で確認してください",
-    "deadline": "12月4日",
-    "prize": "",
     "form_status": "未検出・要確認",
     "form_note": "応募リンク・通常のHTMLフォームを検出できません（JavaScript表示や別導線の可能性あり）。",
     "forms": [],
@@ -67,23 +24,10 @@
     "analysis_reason": "無料応募の記載を検出: 購入不要。応募資格・応募回数・個人情報の取扱いを公式規約で確認してください",
     "deadline": "12月31日",
     "prize": "",
-    "form_status": "応募リンク検出・フォーム未確認",
-    "form_note": "応募導線らしいリンクを検出しました。リンク先がJavaScript形式・外部サービス・アクセス制限等のため、通常のHTMLフォームは確認できませんでした。",
+    "form_status": "未検出・要確認",
+    "form_note": "応募リンク・通常のHTMLフォームを検出できません（JavaScript表示や別導線の可能性あり）。",
     "forms": [],
-    "application_links": [
-      {
-        "url": "https://atari-ba.com/guide/how-to-apply",
-        "label": "応募方法の種類と、それぞれの準備"
-      },
-      {
-        "url": "https://atari-ba.com/list/web",
-        "label": "Web応募"
-      },
-      {
-        "url": "https://atari-ba.com/list/app",
-        "label": "アプリ応募"
-      }
-    ]
+    "application_links": []
   },
   {
     "title": "NEW 一般 【ファミリーマート限定】最大10,000円分のえらべるギフトコードが当たるチャンス！また、10連抽選の特典として、100円分のえらべるギフトがもれなくもらえる！ 2026年12月15日（火） ～ 2027年1月11日（月） ※特典進呈日：2027年1月29日（金）まで",
@@ -154,23 +98,10 @@
     "analysis_reason": "応募に追加操作が必要な可能性: フォロー、会員登録、QRコード、店舗。無料応募の記載があっても、登録・ログイン・SNS操作等を公式規約で確認してください",
     "deadline": "12月20日",
     "prize": "",
-    "form_status": "応募リンク検出・フォーム未確認",
-    "form_note": "応募導線らしいリンクを検出しました。リンク先がJavaScript形式・外部サービス・アクセス制限等のため、通常のHTMLフォームは確認できませんでした。",
+    "form_status": "未検出・要確認",
+    "form_note": "応募リンク・通常のHTMLフォームを検出できません（JavaScript表示や別導線の可能性あり）。",
     "forms": [],
-    "application_links": [
-      {
-        "url": "https://atari-ba.com/guide/how-to-apply",
-        "label": "応募方法の種類と、それぞれの準備"
-      },
-      {
-        "url": "https://atari-ba.com/list/web",
-        "label": "Web応募"
-      },
-      {
-        "url": "https://atari-ba.com/list/app",
-        "label": "アプリ応募"
-      }
-    ]
+    "application_links": []
   },
   {
     "title": "ルル75周年 かぜのマストアイテム プレゼントキャンペーン",
@@ -182,23 +113,10 @@
     "analysis_reason": "無料応募の記載を検出: 購入不要。応募資格・応募回数・個人情報の取扱いを公式規約で確認してください",
     "deadline": "12月23日",
     "prize": "",
-    "form_status": "応募リンク検出・フォーム未確認",
-    "form_note": "応募導線らしいリンクを検出しました。リンク先がJavaScript形式・外部サービス・アクセス制限等のため、通常のHTMLフォームは確認できませんでした。",
+    "form_status": "未検出・要確認",
+    "form_note": "応募リンク・通常のHTMLフォームを検出できません（JavaScript表示や別導線の可能性あり）。",
     "forms": [],
-    "application_links": [
-      {
-        "url": "https://atari-ba.com/guide/how-to-apply",
-        "label": "応募方法の種類と、それぞれの準備"
-      },
-      {
-        "url": "https://atari-ba.com/list/web",
-        "label": "Web応募"
-      },
-      {
-        "url": "https://atari-ba.com/list/app",
-        "label": "アプリ応募"
-      }
-    ]
+    "application_links": []
   },
   {
     "title": "おいしく食べて、農業応援！食の実りプレゼントキャンペーン",
@@ -210,23 +128,10 @@
     "analysis_reason": "応募に追加操作が必要な可能性: フォロー、会員登録。無料応募の記載があっても、登録・ログイン・SNS操作等を公式規約で確認してください",
     "deadline": "12月31日",
     "prize": "",
-    "form_status": "応募リンク検出・フォーム未確認",
-    "form_note": "応募導線らしいリンクを検出しました。リンク先がJavaScript形式・外部サービス・アクセス制限等のため、通常のHTMLフォームは確認できませんでした。",
+    "form_status": "未検出・要確認",
+    "form_note": "応募リンク・通常のHTMLフォームを検出できません（JavaScript表示や別導線の可能性あり）。",
     "forms": [],
-    "application_links": [
-      {
-        "url": "https://atari-ba.com/guide/how-to-apply",
-        "label": "応募方法の種類と、それぞれの準備"
-      },
-      {
-        "url": "https://atari-ba.com/list/web",
-        "label": "Web応募"
-      },
-      {
-        "url": "https://atari-ba.com/list/app",
-        "label": "アプリ応募"
-      }
-    ]
+    "application_links": []
   },
   {
     "title": "プチッと鍋 デカポクッションプレゼントキャンペーン",
@@ -238,23 +143,10 @@
     "analysis_reason": "無料応募の記載を検出: 購入不要。応募資格・応募回数・個人情報の取扱いを公式規約で確認してください",
     "deadline": "1月8日",
     "prize": "",
-    "form_status": "応募リンク検出・フォーム未確認",
-    "form_note": "応募導線らしいリンクを検出しました。リンク先がJavaScript形式・外部サービス・アクセス制限等のため、通常のHTMLフォームは確認できませんでした。",
+    "form_status": "未検出・要確認",
+    "form_note": "応募リンク・通常のHTMLフォームを検出できません（JavaScript表示や別導線の可能性あり）。",
     "forms": [],
-    "application_links": [
-      {
-        "url": "https://atari-ba.com/guide/how-to-apply",
-        "label": "応募方法の種類と、それぞれの準備"
-      },
-      {
-        "url": "https://atari-ba.com/list/web",
-        "label": "Web応募"
-      },
-      {
-        "url": "https://atari-ba.com/list/app",
-        "label": "アプリ応募"
-      }
-    ]
+    "application_links": []
   },
   {
     "title": "ファミペイ 抽選で東京宝塚劇場ペアチケットが当たる！キャンペーン 2026年7月28日（火） ～ 2027年1月11日（月）",
