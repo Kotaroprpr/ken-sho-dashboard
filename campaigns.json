@@ -1,5 +1,20 @@
 [
   {
+    "title": "楽天ブックス『ぽこ あ ポケモン』マグカップが当たるXキャンペーン",
+    "url": "https://atari-ba.com/campaign/3c7ad275-ed06-4548-91fe-2a83a613fb40",
+    "source_url": "https://atari-ba.com/list/open",
+    "first_seen": "2026-12-17T22:48:35.062898+00:00",
+    "status": "未確認",
+    "analysis_status": "手動確認",
+    "analysis_reason": "応募に追加操作が必要な可能性: フォロー、リポスト、ハッシュタグ。無料応募の記載があっても、登録・ログイン・SNS操作等を公式規約で確認してください",
+    "deadline": "12月25日",
+    "prize": "",
+    "form_status": "未検出・要確認",
+    "form_note": "応募リンク・通常のHTMLフォームを検出できません（JavaScript表示や別導線の可能性あり）。",
+    "forms": [],
+    "application_links": []
+  },
+  {
     "title": "国宝枕 -花鳥風月- プレゼントキャンペーン #自分サンタ",
     "url": "https://atari-ba.com/campaign/9bca1ce6-0b17-427c-9897-1ebaf8efd368",
     "source_url": "https://atari-ba.com/list/open",
@@ -35,42 +50,13 @@
     "source_url": "https://www.family.co.jp/campaign.html",
     "first_seen": "2026-12-14T23:38:48.696317+00:00",
     "status": "未確認",
-    "analysis_status": "対象外候補",
-    "analysis_reason": "購入が応募条件である可能性の高い表現: 対象商品を購入、レシートをアップロード",
-    "deadline": "2027年1月12日",
+    "analysis_status": "要確認",
+    "analysis_reason": "ページ取得失敗: HTTPError",
+    "deadline": "",
     "prize": "",
-    "form_status": "フォーム検出",
-    "form_note": "公開HTMLから入力欄の構造のみ検出。個人情報の取得・入力・送信は行っていません。",
-    "forms": [
-      {
-        "url": "https://vdpro.jp/fm.posacards14/index.html#form_top",
-        "method": "post",
-        "fields": [
-          {
-            "type": "text",
-            "label": "〇〇〇@〇〇〇.com"
-          }
-        ],
-        "source": "https://vdpro.jp/fm.posacards14/",
-        "discovery": "キャンペーンページ内"
-      },
-      {
-        "url": "https://vdpro.jp/fm.posacards14/index.html#form_first",
-        "method": "post",
-        "fields": [
-          {
-            "type": "text",
-            "label": "〇〇〇@〇〇〇.com"
-          },
-          {
-            "type": "checkbox",
-            "label": "利用規約 、 個人情報の取扱いについて に同意する"
-          }
-        ],
-        "source": "https://vdpro.jp/fm.posacards14/",
-        "discovery": "キャンペーンページ内"
-      }
-    ],
+    "form_status": "未検出・要確認",
+    "form_note": "キャンペーンページを取得できません（リダイレクト・非HTML・アクセス制限等の可能性）",
+    "forms": [],
     "application_links": []
   },
   {
