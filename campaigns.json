@@ -1,5 +1,20 @@
 [
   {
+    "title": "カモンハウス会員限定特別企画 東京ディズニーリゾート®・パークチケット プレゼントキャンペーン",
+    "url": "https://atari-ba.com/campaign/b7fa178c-662b-41c0-a30d-f40443a56fe6",
+    "source_url": "https://atari-ba.com/list/open",
+    "first_seen": "2026-12-25T22:52:03.296850+00:00",
+    "status": "未確認",
+    "analysis_status": "手動確認",
+    "analysis_reason": "応募に追加操作が必要な可能性: フォロー、会員登録。無料応募の記載があっても、登録・ログイン・SNS操作等を公式規約で確認してください",
+    "deadline": "1月25日",
+    "prize": "",
+    "form_status": "未検出・要確認",
+    "form_note": "応募リンク・通常のHTMLフォームを検出できません（JavaScript表示や別導線の可能性あり）。",
+    "forms": [],
+    "application_links": []
+  },
+  {
     "title": "国宝枕 -花鳥風月- Instagramプレゼントキャンペーン #自分サンタ",
     "url": "https://atari-ba.com/campaign/bda2884a-fd1b-4433-9011-7d0360f7e83a",
     "source_url": "https://atari-ba.com/list/open",
@@ -20,12 +35,12 @@
     "source_url": "https://atari-ba.com/list/open",
     "first_seen": "2026-12-17T22:48:35.062898+00:00",
     "status": "未確認",
-    "analysis_status": "手動確認",
-    "analysis_reason": "応募に追加操作が必要な可能性: フォロー、リポスト、ハッシュタグ、会員登録。無料応募の記載があっても、登録・ログイン・SNS操作等を公式規約で確認してください",
-    "deadline": "12月25日",
+    "analysis_status": "要確認",
+    "analysis_reason": "ページ取得失敗: HTTPError",
+    "deadline": "",
     "prize": "",
     "form_status": "未検出・要確認",
-    "form_note": "応募リンク・通常のHTMLフォームを検出できません（JavaScript表示や別導線の可能性あり）。",
+    "form_note": "キャンペーンページを取得できません（リダイレクト・非HTML・アクセス制限等の可能性）",
     "forms": [],
     "application_links": []
   },
