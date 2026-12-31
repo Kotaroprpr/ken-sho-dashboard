@@ -1,5 +1,28 @@
 [
   {
+    "title": "NEW 一般 楽天SPU！お買いものパンダもこもこポーチが抽選で当たる！ ファミマでSPU条件達成すると、お買いものパンダもこもこポーチが抽選で500名さまに当たる！ 1月1日（金） ～ 1月31日（日）",
+    "url": "https://pointcard.rakuten.co.jp/campaign/familymart/20270101/spu/?scid=we_part_hp_cp",
+    "source_url": "https://www.family.co.jp/campaign.html",
+    "first_seen": "2026-12-31T22:52:00.886312+00:00",
+    "status": "未確認",
+    "analysis_status": "手動確認",
+    "analysis_reason": "応募に追加操作が必要な可能性: フォロー、会員登録、ログイン、店舗。無料応募の記載があっても、登録・ログイン・SNS操作等を公式規約で確認してください",
+    "deadline": "2027/1/1",
+    "prize": "",
+    "form_status": "フォーム検出",
+    "form_note": "公開HTMLから入力欄の構造のみ検出。個人情報の取得・入力・送信は行っていません。",
+    "forms": [
+      {
+        "url": "https://pointcard.rakuten.co.jp/campaign/familymart/20270101/spu/?scid=we_part_hp_cp",
+        "method": "get",
+        "fields": [],
+        "source": "https://pointcard.rakuten.co.jp/campaign/familymart/20270101/spu/?scid=we_part_hp_cp",
+        "discovery": "キャンペーンページ内"
+      }
+    ],
+    "application_links": []
+  },
+  {
     "title": "LINE友だち限定！ドリンククーポンが当たるスクラッチキャンペーン",
     "url": "https://atari-ba.com/campaign/0bf92b00-8de5-47c7-859e-9b7294cb44e5",
     "source_url": "https://atari-ba.com/list/open",
@@ -80,12 +103,12 @@
     "source_url": "https://atari-ba.com/list/open",
     "first_seen": "2026-12-14T23:38:52.834041+00:00",
     "status": "未確認",
-    "analysis_status": "対象外候補",
-    "analysis_reason": "購入が応募条件である可能性の高い表現: 買って応募",
-    "deadline": "12月31日",
+    "analysis_status": "要確認",
+    "analysis_reason": "ページ取得失敗: HTTPError",
+    "deadline": "",
     "prize": "",
     "form_status": "未検出・要確認",
-    "form_note": "応募リンク・通常のHTMLフォームを検出できません（JavaScript表示や別導線の可能性あり）。",
+    "form_note": "キャンペーンページを取得できません（リダイレクト・非HTML・アクセス制限等の可能性）",
     "forms": [],
     "application_links": []
   },
@@ -184,12 +207,12 @@
     "source_url": "https://atari-ba.com/list/open",
     "first_seen": "2026-12-08T13:18:34.985410+00:00",
     "status": "未確認",
-    "analysis_status": "対象外候補",
-    "analysis_reason": "購入が応募条件である可能性の高い表現: 買って応募",
-    "deadline": "12月31日",
+    "analysis_status": "要確認",
+    "analysis_reason": "ページ取得失敗: HTTPError",
+    "deadline": "",
     "prize": "",
     "form_status": "未検出・要確認",
-    "form_note": "応募リンク・通常のHTMLフォームを検出できません（JavaScript表示や別導線の可能性あり）。",
+    "form_note": "キャンペーンページを取得できません（リダイレクト・非HTML・アクセス制限等の可能性）",
     "forms": [],
     "application_links": []
   },
